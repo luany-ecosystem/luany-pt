@@ -6,6 +6,11 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [Unreleased]
+
+### Added
+- `->cache($ttl, $etiquetas)` on routes — luany/framework 1.17's automatic page cache: the page is stored on the first visit and served from the cache until the data it shows changes. `etiquetas` are tags of your own, for data the database cannot see. Requires luany/core 1.5.
+
 ## [1.0.2] — 2026-11-24
 
 ### Added

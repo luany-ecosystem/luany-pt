@@ -35,6 +35,16 @@ class RotaTest extends TestCase
         $this->assertCount(3, Route::getRoutes());
     }
 
+    public function test_page_cache(): void
+    {
+        Rota::get('/produtos/{id}', fn () => 'ok')->nome('produtos.ver')->cache(3600);
+        Rota::get('/menu', fn () => 'ok')->cache(ttl: 600, etiquetas: ['menu']);
+
+        $routes = $this->routes();
+        $this->assertSame(['ttl' => 3600, 'tags' => []], $routes['GET /produtos/{id}']['cache']);
+        $this->assertSame(['ttl' => 600, 'tags' => ['menu']], $routes['GET /menu']['cache']);
+    }
+
     public function test_resources_with_portuguese_options(): void
     {
         Rota::recurso('produtos', 'App\\Controllers\\ProdutoControlador', ['apenas' => ['index', 'show']]);

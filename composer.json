@@ -11,11 +11,19 @@
             "role": "Lead Engineer"
         }
     ],
-    "keywords": ["php", "luany", "portugues", "portuguese", "orm", "framework", "pt"],
+    "keywords": [
+        "php",
+        "luany",
+        "portugues",
+        "portuguese",
+        "orm",
+        "framework",
+        "pt"
+    ],
     "homepage": "https://github.com/luany-ecosystem/luany-pt",
     "require": {
         "php": ">=8.2",
-        "luany/core": "^1.4",
+        "luany/core": "^1.5",
         "luany/database": "^1.9",
         "luany/framework": "^1.14"
     },
