@@ -93,6 +93,7 @@ Colunas: `texto`, `textoLongo`, `textoExtenso`, `inteiro`, `inteiroGrande`, `dec
 use Luany\Pt\Rota;
 
 Rota::get('/', [InicioControlador::class, 'index'])->nome('inicio');
+Rota::get('/produtos/{produto}', [ProdutoControlador::class, 'show'])->cache(3600); // cache automática da página
 Rota::recurso('produtos', ProdutoControlador::class, ['exceto' => ['destroy']]);
 Rota::prefixo('/admin')->middleware(Autenticado::class)->grupo(function () {
     Rota::vista('/painel', 'admin.painel')->nome('admin.painel');
