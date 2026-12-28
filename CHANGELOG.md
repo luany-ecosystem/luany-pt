@@ -6,6 +6,15 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [Unreleased]
+
+### Added
+- `->cache(ttl: 600, variar: ['cookie:moeda', 'header:X-Pais'])` keeps one page for each value of a cookie, a header or a request attribute (`attribute:moeda`).
+- `Rota::recurso(..., ['parametro' => 'comentario'])` for nested resources.
+
+### Changed
+- Requires luany/core 1.6 and luany/framework 1.18 (earlier versions would ignore `variar`).
+
 ## [1.1.0] — 2026-12-27
 
 ### Added

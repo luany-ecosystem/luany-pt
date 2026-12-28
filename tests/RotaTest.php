@@ -43,6 +43,15 @@ class RotaTest extends TestCase
         $routes = $this->routes();
         $this->assertSame(['ttl' => 3600, 'tags' => []], $routes['GET /produtos/{id}']['cache']);
         $this->assertSame(['ttl' => 600, 'tags' => ['menu']], $routes['GET /menu']['cache']);
+
+        Rota::get('/precos', fn () => 'ok')->cache(ttl: 600, variar: ['cookie:moeda']);
+        $this->assertSame(['ttl' => 600, 'tags' => [], 'vary' => ['cookie:moeda']], $this->routes()['GET /precos']['cache']);
+    }
+
+    public function test_nested_resource_parameter(): void
+    {
+        Rota::recurso('artigos/{id}/comentarios', 'App\\Controllers\\ComentarioControlador', ['apenas' => ['show'], 'parametro' => 'comentario']);
+        $this->assertSame(['/artigos/{id}/comentarios/{comentario}'], array_column(Route::getRoutes(), 'uri'));
     }
 
     public function test_resources_with_portuguese_options(): void

@@ -34,10 +34,11 @@ final class RotaDefinida
      *
      * @param int                $ttl       segundos de validade máxima (rede de segurança), pelo menos 1
      * @param array<int, string> $etiquetas etiquetas próprias, para dados que a base de dados não vê
+     * @param array<int, string> $variar    uma página para cada valor: 'cookie:moeda', 'header:X-Pais'
      */
-    public function cache(int $ttl, array $etiquetas = []): self
+    public function cache(int $ttl, array $etiquetas = [], array $variar = []): self
     {
-        $this->rota->cache($ttl, $etiquetas);
+        $this->rota->cache($ttl, $etiquetas, $variar);
         return $this;
     }
 
