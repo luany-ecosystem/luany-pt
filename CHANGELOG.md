@@ -6,7 +6,7 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ---
 
-## [Unreleased]
+## [1.2.0] — 2026-12-28
 
 ### Added
 - `->cache(ttl: 600, variar: ['cookie:moeda', 'header:X-Pais'])` keeps one page for each value of a cookie, a header or a request attribute (`attribute:moeda`).
