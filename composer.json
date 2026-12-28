@@ -23,7 +23,7 @@
     "homepage": "https://github.com/luany-ecosystem/luany-pt",
     "require": {
         "php": ">=8.2",
-        "luany/core": "^1.5",
+        "luany/core": "^1.6",
         "luany/database": "^1.9",
         "luany/framework": "^1.14"
     },

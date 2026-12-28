@@ -52,7 +52,7 @@ final class Rota
 
     /**
      * As 7 rotas de um recurso. Opções: ['apenas' => [...]] / ['exceto' => [...]]
-     * (ou only / except).
+     * (ou only / except); num recurso aninhado, ['parametro' => 'comentario'].
      *
      * @param array<string, mixed> $opcoes
      */
@@ -115,7 +115,7 @@ final class Rota
      */
     private static function opcoes(array $opcoes): array
     {
-        foreach (['apenas' => 'only', 'exceto' => 'except'] as $pt => $en) {
+        foreach (['apenas' => 'only', 'exceto' => 'except', 'parametro' => 'parameter'] as $pt => $en) {
             if (isset($opcoes[$pt])) {
                 $opcoes[$en] = $opcoes[$pt];
                 unset($opcoes[$pt]);
