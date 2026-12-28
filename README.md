@@ -1,5 +1,9 @@
 # luany/pt — Luany em Português
 
+[![Packagist](https://img.shields.io/packagist/v/luany/pt)](https://packagist.org/packages/luany/pt) [![CI](https://github.com/luany-ecosystem/luany-pt/actions/workflows/ci.yml/badge.svg)](https://github.com/luany-ecosystem/luany-pt/actions/workflows/ci.yml) [![PHP](https://img.shields.io/packagist/dependency-v/luany/pt/php)](https://packagist.org/packages/luany/pt) [![License](https://img.shields.io/packagist/l/luany/pt)](LICENSE)
+
+**Documentação:** [docs.luany.dev](https://docs.luany.dev/pt) (português · English)
+
 A API do framework [Luany](https://docs.luany.dev) em português: modelos, consultas, migrations, rotas e helpers.
 
 ```bash
