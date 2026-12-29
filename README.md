@@ -125,6 +125,13 @@ Rota::prefixo('/admin')->middleware(Autenticado::class)->grupo(function () {
 });
 ```
 
+Os endereços dos formulários de um recurso são `/produtos/create` e `/produtos/{id}/edit`. Para os ter em português:
+
+```php
+Rota::recurso('produtos', ProdutoControlador::class, ['caminhos' => ['create' => 'criar', 'edit' => 'editar']]);
+rota('produtos.create');   // /produtos/criar
+```
+
 Os verbos HTTP não se traduzem. Também: `qualquer`, `recursoApi`, `grupo`, `vincular`, `modelo`.
 
 ## Tarefas e agenda

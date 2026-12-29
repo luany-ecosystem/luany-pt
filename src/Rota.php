@@ -54,11 +54,47 @@ final class Rota
      * As 7 rotas de um recurso. Opções: ['apenas' => [...]] / ['exceto' => [...]]
      * (ou only / except); num recurso aninhado, ['parametro' => 'comentario'].
      *
+     * Os endereços dos formulários são /produtos/create e /produtos/{id}/edit.
+     * Em português:
+     *
+     *   Rota::recurso('produtos', ProdutoControlador::class, ['caminhos' => ['create' => 'criar', 'edit' => 'editar']]);
+     *
+     * O método do controlador e o nome da rota não mudam: rota('produtos.create') dá /produtos/criar.
+     *
      * @param array<string, mixed> $opcoes
      */
     public static function recurso(string $nome, string $controlador, array $opcoes = []): void
     {
-        Route::resource($nome, $controlador, self::opcoes($opcoes));
+        $opcoes   = self::opcoes($opcoes);
+        $caminhos = $opcoes['caminhos'] ?? [];
+        unset($opcoes['caminhos']);
+
+        $exceto = is_array($opcoes['except'] ?? null) ? $opcoes['except'] : [];
+        $base   = '/' . trim($nome, '/');
+        foreach (self::caminhos($caminhos) as $acao => $caminho) {
+            if (!in_array($acao, $exceto, true) && (!is_array($opcoes['only'] ?? null) || in_array($acao, $opcoes['only'], true))) {
+                $parametro = is_string($opcoes['parameter'] ?? null) ? $opcoes['parameter'] : 'id';
+                // Antes das outras: /produtos/criar não pode chegar a /produtos/{id}.
+                Route::get($acao === 'edit' ? "{$base}/{{$parametro}}/{$caminho}" : "{$base}/{$caminho}", [$controlador, $acao])->name("{$nome}.{$acao}");
+            }
+            $exceto[] = $acao;
+        }
+
+        Route::resource($nome, $controlador, ['except' => $exceto] + $opcoes);
+    }
+
+    /** @return array<string, string> */
+    private static function caminhos(mixed $caminhos): array
+    {
+        $validos = [];
+        foreach (is_array($caminhos) ? $caminhos : [$caminhos] as $acao => $caminho) {
+            if (!in_array($acao, ['create', 'edit'], true) || !is_string($caminho) || preg_match('/^[\w-]+$/Du', $caminho) !== 1) {
+                throw new \InvalidArgumentException("'caminhos' só muda os endereços de create e edit: ['create' => 'criar', 'edit' => 'editar'].");
+            }
+            $validos[$acao] = $caminho;
+        }
+
+        return $validos;
     }
 
     /** @param array<string, mixed> $opcoes */

@@ -6,6 +6,11 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [Unreleased]
+
+### Added
+- Portuguese addresses for the forms of a resource: `Rota::recurso('livros', LivroControlador::class, ['caminhos' => ['create' => 'criar', 'edit' => 'editar']])` gives `/livros/criar` and `/livros/{id}/editar`. The methods of the controller and the names of the routes stay the same, and so do the addresses of a resource without the option.
+
 ## [1.3.0] — 2026-12-29
 
 ### Added
