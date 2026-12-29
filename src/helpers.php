@@ -119,3 +119,112 @@ if (!function_exists('data')) {
         return format_date($valor, $estilo);
     }
 }
+
+if (!function_exists('lembrar')) {
+    /**
+     * Um valor da cache; calcula-o e guarda-o se não estiver lá.
+     *   lembrar('totais', 600, fn () => Venda::consulta()->somar('valor'));
+     *
+     * @param \Closure(): mixed $calcular
+     * @param bool              $vigiar   esquece-o quando os dados que leu mudarem
+     */
+    function lembrar(string $chave, null|int|\DateInterval $validade, \Closure $calcular, bool $vigiar = false): mixed
+    {
+        return cache()->remember($chave, $validade, $calcular, $vigiar);
+    }
+}
+
+if (!function_exists('esquecer')) {
+    function esquecer(string $chave): bool
+    {
+        return cache()->forget($chave);
+    }
+}
+
+if (!function_exists('despachar')) {
+    /** @param int $espera segundos antes de poder correr */
+    function despachar(\Luany\Framework\Queue\Job $tarefa, int $espera = 0, string $fila = 'default'): string
+    {
+        return dispatch($tarefa, $espera, $fila);
+    }
+}
+
+if (!function_exists('agenda')) {
+    function agenda(): \Luany\Pt\Agenda
+    {
+        return new \Luany\Pt\Agenda(schedule());
+    }
+}
+
+if (!function_exists('armazenamento')) {
+    function armazenamento(?string $disco = null): \Luany\Pt\Disco
+    {
+        return new \Luany\Pt\Disco(storage($disco));
+    }
+}
+
+if (!function_exists('correio')) {
+    function correio(string $email, string $nome = ''): \Luany\Pt\Mensagem
+    {
+        return new \Luany\Pt\Mensagem(mailer()->to($email, $nome));
+    }
+}
+
+if (!function_exists('autenticacao')) {
+    function autenticacao(): \Luany\Pt\Autenticacao
+    {
+        return new \Luany\Pt\Autenticacao(auth());
+    }
+}
+
+if (!function_exists('permissoes')) {
+    function permissoes(): \Luany\Pt\Permissoes
+    {
+        return new \Luany\Pt\Permissoes(gate());
+    }
+}
+
+if (!function_exists('pode')) {
+    function pode(string $permissao, mixed ...$argumentos): bool
+    {
+        return can($permissao, ...$argumentos);
+    }
+}
+
+if (!function_exists('autorizar')) {
+    /** 403 se o utilizador não puder. */
+    function autorizar(string $permissao, mixed ...$argumentos): void
+    {
+        authorize($permissao, ...$argumentos);
+    }
+}
+
+if (!function_exists('chavesApi')) {
+    function chavesApi(): \Luany\Pt\ChavesApi
+    {
+        return new \Luany\Pt\ChavesApi(apiTokens());
+    }
+}
+
+if (!function_exists('aviso')) {
+    /** Uma mensagem para a página seguinte: aviso('success', 'Produto criado.'). */
+    function aviso(string $tipo, string $mensagem): void
+    {
+        flash($tipo, $mensagem);
+    }
+}
+
+if (!function_exists('obterAviso')) {
+    /** @return array{type: string, message: string}|null */
+    function obterAviso(): ?array
+    {
+        return get_flash();
+    }
+}
+
+if (!function_exists('idioma')) {
+    function idioma(): string
+    {
+        return locale();
+    }
+}

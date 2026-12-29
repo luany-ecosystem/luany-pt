@@ -58,6 +58,31 @@ $novo->apagar();
 | `paraArray`, `paraJson`, `existe`, `chavePrimaria`, `foiAlterado` | toArray… | `paginar`, `extrair`, `contar`, `emBlocos` | paginate, pluck, count, chunk |
 | `temUm`, `temMuitos`, `pertenceA`, `pertenceAMuitos` | relações | `escopoX()` | scopeX() |
 
+Mais em `Consulta`:
+
+| | |
+|---|---|
+| Condições | `ondeEm`, `ondeNaoEm`, `ondeEntre`, `ondeNaoEntre`, `ondeNulo`, `ondeNaoNulo`, `ondeColuna`, `ondeSql`, `ondeGrupo`, `quando` |
+| Relações | `ondeNaoTem`, `ouOndeTem`, `naoTem` |
+| Junções e grupos | `juntar`, `juntarEsquerda`, `agruparPor`, `tendo`, `tendoSql`, `selecionar`, `selecionarSql`, `distintos` |
+| Ordem | `ordenarPorDesc`, `ordenarPorSql`, `saltar` |
+| Totais | `somar`, `media`, `minimo`, `maximo`, `existe` |
+| Muitas linhas | `emBlocosPorId`, `percorrer` |
+| Alterar | `atualizar`, `apagar`, `aumentar`, `diminuir`, `inserirOuAtualizar` |
+| Bloquear, numa transação | `bloquearParaAlterar`, `bloquearParaLer` |
+
+```php
+Livro::consulta()
+    ->quando($pedido->query('autor'), fn (Consulta $c, $autor) => $c->onde('autor_id', $autor))
+    ->ondeGrupo(fn (Consulta $c) => $c->onde('paginas', '<', 200)->ouOnde('gratuito', true))
+    ->ordenarPorDesc('created_at')
+    ->paginar(20);
+```
+
+Eventos: `Livro::antesDeGuardar(fn (Livro $l) => …)`, com `antesDe` e `depoisDe` para `Criar`, `Atualizar`, `Guardar`, `Apagar` e `Restaurar`. Uma função `antesDe…` que devolve `false` impede a operação.
+
+Eliminação lógica: `use EliminacaoLogica;` no modelo dá `restaurar()`, `foiApagado()` e `apagarDefinitivamente()`, e `comApagados()` e `soApagados()` nas consultas.
+
 ## Migrations
 
 ```php
@@ -102,9 +127,53 @@ Rota::prefixo('/admin')->middleware(Autenticado::class)->grupo(function () {
 
 Os verbos HTTP não se traduzem. Também: `qualquer`, `recursoApi`, `grupo`, `vincular`, `modelo`.
 
+## Tarefas e agenda
+
+```php
+use Luany\Pt\Tarefa;
+
+final class EnviarFatura extends Tarefa
+{
+    public int $tries = 5;
+
+    public function __construct(private Fatura $fatura) {}
+
+    public function executar(): void
+    {
+        correio($this->fatura->email)->assunto('A sua fatura')->enviar('emails.fatura', ['fatura' => $this->fatura]);
+    }
+
+    public function falhou(\Throwable $erro): void { /* já não volta a tentar */ }
+}
+
+despachar(new EnviarFatura($fatura));
+
+// bootstrap/schedule.php
+agenda()->tarefa(new EnviarRelatorio())->diasUteis('08:00');
+agenda()->chamar('limpar chaves', fn () => chavesApi()->limpar())->diariamente('03:00');
+```
+
+`executar()` recebe os serviços que os parâmetros pedirem. `$tries` (tentativas) e `$timeout` (segundos de cada uma) mantêm o nome inglês, porque é a fila que os lê.
+
+## Ficheiros, permissões e autenticação
+
+```php
+$caminho = armazenamento()->guardarEnviado('avatares', $pedido->file('avatar'));
+return armazenamento('privado')->descarregar($caminho, 'fatura.pdf');
+
+permissoes()->definir('ver-relatorios', fn (Utilizador $u) => $u->perfil === 'gestor');
+if (pode('ver-relatorios')) { … }
+autorizar('atualizar', $produto);          // 403 se não puder
+
+$chave = chavesApi()->criar($utilizador, 'Telemóvel', ['ler']);
+
+autenticacao()->tentar(['email' => $email, 'password' => $senha]);
+autenticacao()->utilizador();
+```
+
 ## Helpers
 
-`vista()`, `redirecionar()`, `resposta()`, `validar()`, `rota()`, `configuracao()`, `sessao()`, `valorAnterior()`, `abortar()`, `traduzir()`, `registo()` (ou `registro()`), `data()` (datas no locale da aplicação: `data($artigo->created_at, 'long')` → `23 de novembro de 2026`; estilos `short`, `medium`, `long`, `full`, `time`, `datetime`). Iguais: `url()`, `e()`, `env()`, `asset()`.
+`vista()`, `redirecionar()`, `resposta()`, `validar()`, `rota()`, `configuracao()`, `sessao()`, `valorAnterior()`, `abortar()`, `traduzir()`, `registo()` (ou `registro()`), `data()` (datas no locale da aplicação: `data($artigo->created_at, 'long')` → `23 de novembro de 2026`; estilos `short`, `medium`, `long`, `full`, `time`, `datetime`). Também: `lembrar()` e `esquecer()` (cache), `aviso()` e `obterAviso()` (mensagem para a página seguinte), `idioma()`. Iguais: `url()`, `e()`, `env()`, `asset()`.
 
 ## Com o resto do "Luany em Português"
 

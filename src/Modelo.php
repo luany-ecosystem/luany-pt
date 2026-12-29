@@ -180,6 +180,17 @@ abstract class Modelo extends Model
         return $this->update($atributos);
     }
 
+    /** Soma na base de dados, sem perder alterações simultâneas. */
+    public function aumentar(string $coluna, int|float|string $valor = 1): bool
+    {
+        return $this->increment($coluna, $valor);
+    }
+
+    public function diminuir(string $coluna, int|float|string $valor = 1): bool
+    {
+        return $this->decrement($coluna, $valor);
+    }
+
     public function apagar(): bool
     {
         return $this->delete();
@@ -222,6 +233,64 @@ abstract class Modelo extends Model
     public function foiAlterado(?string $atributo = null): bool
     {
         return $this->isDirty($atributo);
+    }
+
+    // ── Eventos ─────────────────────────────────────────────────────────────
+    // As funções antesDe…() podem devolver false para impedir a operação.
+
+    public static function antesDeCriar(callable $funcao): void
+    {
+        static::creating($funcao);
+    }
+
+    public static function depoisDeCriar(callable $funcao): void
+    {
+        static::created($funcao);
+    }
+
+    public static function antesDeAtualizar(callable $funcao): void
+    {
+        static::updating($funcao);
+    }
+
+    public static function depoisDeAtualizar(callable $funcao): void
+    {
+        static::updated($funcao);
+    }
+
+    public static function antesDeGuardar(callable $funcao): void
+    {
+        static::saving($funcao);
+    }
+
+    public static function depoisDeGuardar(callable $funcao): void
+    {
+        static::saved($funcao);
+    }
+
+    public static function antesDeApagar(callable $funcao): void
+    {
+        static::deleting($funcao);
+    }
+
+    public static function depoisDeApagar(callable $funcao): void
+    {
+        static::deleted($funcao);
+    }
+
+    public static function antesDeRestaurar(callable $funcao): void
+    {
+        static::restoring($funcao);
+    }
+
+    public static function depoisDeRestaurar(callable $funcao): void
+    {
+        static::restored($funcao);
+    }
+
+    public static function observar(object|string $observador): void
+    {
+        static::observe($observador);
     }
 
     // ── Relações ────────────────────────────────────────────────────────────
