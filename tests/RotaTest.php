@@ -2,6 +2,7 @@
 
 namespace Luany\Pt\Tests;
 
+use Luany\Core\Http\Request;
 use Luany\Core\Routing\Route;
 use Luany\Pt\ChaveEstrangeira;
 use Luany\Pt\Rota;
@@ -64,6 +65,45 @@ class RotaTest extends TestCase
         $this->assertNotContains('/produtos/create', $uris);
         $this->assertNotContains('/categorias/create', $uris);
         $this->assertCount(2 + 5, Route::getRoutes(), 'index+show; api: index, store, show, update (PUT and PATCH)');
+    }
+
+    public function test_resource_with_portuguese_paths(): void
+    {
+        $pt = ['caminhos' => ['create' => 'criar', 'edit' => 'editar']];
+        Rota::recurso('livros', 'App\\Controllers\\LivroControlador', $pt);
+        $this->assertSame(['/livros/criar', '/livros/7/editar'], [rota('livros.create'), rota('livros.edit', ['id' => 7])]);
+        $rotas = $this->routes();
+        $this->assertCount(8, $rotas);
+        $this->assertArrayNotHasKey('GET /livros/create', $rotas);
+        foreach (['/livros/criar' => 'create', '/livros/7/editar' => 'edit', '/livros/7' => 'show', '/livros' => 'index'] as $uri => $acao) {
+            $this->assertSame("livros.{$acao}", Route::router()->match(new Request('GET', $uri))['name'] ?? null, $uri);
+        }
+
+        Route::reset();
+        Rota::prefixo('/admin')->grupo(fn () => Rota::recurso('artigos/{id}/notas', 'App\\C', $pt + ['parametro' => 'nota', 'exceto' => ['create', 'destroy']]));
+        $this->assertArrayHasKey('GET /admin/artigos/{id}/notas/{nota}/editar', $this->routes());
+        $this->assertCount(6, $this->routes(), 'index, store, show, edit, update (PUT and PATCH)');
+    }
+
+    public function test_only_and_paths(): void
+    {
+        Rota::recurso('livros', 'App\\C', ['apenas' => ['index', 'edit'], 'caminhos' => ['create' => 'criar', 'edit' => 'editar']]);
+        $this->assertEqualsCanonicalizing(['/livros', '/livros/{id}/editar'], array_column(Route::getRoutes(), 'uri'));
+        Rota::recurso('autores', 'App\\C', ['caminhos' => ['edit' => 'editar']]);
+        $this->assertContains('/autores/create', array_column(Route::getRoutes(), 'uri'));
+    }
+
+    public function test_wrong_paths_are_refused(): void
+    {
+        foreach ([['show' => 'ver'], ['create' => 'a/b'], 'pt'] as $caminhos) {
+            try {
+                Rota::recurso('livros', 'App\\C', ['caminhos' => $caminhos]);
+                $this->fail('refused');
+            } catch (\InvalidArgumentException $e) {
+                $this->assertStringContainsString('criar', $e->getMessage());
+            }
+        }
+        $this->assertSame([], Route::getRoutes());
     }
 
     public function test_groups_and_prefixes(): void
