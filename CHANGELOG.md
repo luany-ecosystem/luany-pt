@@ -6,7 +6,7 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ---
 
-## [Unreleased]
+## [1.3.0] — 2026-12-29
 
 ### Added
 - **Queries:** `ondeEm`, `ondeNaoEm`, `ondeEntre`, `ondeNulo`, `ondeNaoNulo`, `ondeColuna`, `ondeSql`, `ondeGrupo`, `ondeNaoTem`, `naoTem`, `quando`, `juntar`, `juntarEsquerda`, `agruparPor`, `tendo`, `selecionar`, `distintos`, `ordenarPorDesc`, `saltar`, `somar`, `media`, `minimo`, `maximo`, `existe`, `emBlocosPorId`, `percorrer`, `bloquearParaAlterar`, `bloquearParaLer`, `atualizar`, `apagar`, `aumentar`, `diminuir`, `inserirOuAtualizar`, `comApagados`, `soApagados` and their variants. The full list is in `resources/aliases.pt.json`.
