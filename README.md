@@ -158,8 +158,8 @@ agenda()->chamar('limpar chaves', fn () => chavesApi()->limpar())->diariamente('
 ## Ficheiros, permissões e autenticação
 
 ```php
-$caminho = armazenamento()->guardarEnviado('avatares', $pedido->file('avatar'));
-return armazenamento('privado')->descarregar($caminho, 'fatura.pdf');
+$caminho = armazenamento('public')->guardarEnviado('avatares', $pedido->file('avatar'));
+return armazenamento()->descarregar('faturas/2026-001.pdf', 'fatura.pdf');
 
 permissoes()->definir('ver-relatorios', fn (Utilizador $u) => $u->perfil === 'gestor');
 if (pode('ver-relatorios')) { … }

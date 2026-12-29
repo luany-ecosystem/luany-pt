@@ -8,8 +8,8 @@ use Luany\Framework\Storage\Disk;
 /**
  * Disco — ficheiros da aplicação (= Disk), locais ou num serviço S3.
  *
- *   $caminho = armazenamento()->guardarEnviado('avatares', $pedido->file('avatar'));
- *   armazenamento('privado')->descarregar($caminho, 'fatura.pdf');
+ *   $caminho = armazenamento('public')->guardarEnviado('avatares', $pedido->file('avatar'));
+ *   armazenamento()->descarregar('faturas/2026-001.pdf', 'fatura.pdf');
  */
 final class Disco
 {

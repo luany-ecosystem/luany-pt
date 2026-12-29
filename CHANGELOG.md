@@ -20,7 +20,7 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 - Helpers `lembrar()`, `esquecer()`, `aviso()`, `obterAviso()` and `idioma()`.
 
 ### Changed
-- The helpers above are new global functions. If your project has a function of its own with one of these names, declared without `function_exists()`, rename it before updating. The same goes for model methods with the names above and other parameters.
+- The helpers above are new global functions. If your project has a function of its own with one of these names, declared without `function_exists()`, rename it before updating. The same goes for model methods with the names above and other parameters. A scope with the name of a new query method (`escopoSomar`, `escopoExiste`…) is no longer called: the new method runs instead, sometimes without an error, so rename those scopes too.
 - Requires luany/core 1.7, luany/database 1.16 and luany/framework 1.22.
 
 ## [1.2.0] — 2026-12-28
