@@ -1014,6 +1014,1161 @@
       "en": "format_date",
       "pt": "data",
       "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.ondeEm",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "whereIn",
+      "pt": "ondeEm",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.ondeNaoEm",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "whereNotIn",
+      "pt": "ondeNaoEm",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.ouOndeEm",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "orWhereIn",
+      "pt": "ouOndeEm",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.ondeEntre",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "whereBetween",
+      "pt": "ondeEntre",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.ondeNaoEntre",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "whereNotBetween",
+      "pt": "ondeNaoEntre",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.ondeNulo",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "whereNull",
+      "pt": "ondeNulo",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.ondeNaoNulo",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "whereNotNull",
+      "pt": "ondeNaoNulo",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.ondeColuna",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "whereColumn",
+      "pt": "ondeColuna",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.ondeSql",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "whereRaw",
+      "pt": "ondeSql",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.ouOndeSql",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "orWhereRaw",
+      "pt": "ouOndeSql",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.selecionar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "select",
+      "pt": "selecionar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.selecionarSql",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "selectRaw",
+      "pt": "selecionarSql",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.distintos",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "distinct",
+      "pt": "distintos",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.juntar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "join",
+      "pt": "juntar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.juntarEsquerda",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "leftJoin",
+      "pt": "juntarEsquerda",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.agruparPor",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "groupBy",
+      "pt": "agruparPor",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.tendo",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "having",
+      "pt": "tendo",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.tendoSql",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "havingRaw",
+      "pt": "tendoSql",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.ordenarPorDesc",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "orderByDesc",
+      "pt": "ordenarPorDesc",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.ordenarPorSql",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "orderByRaw",
+      "pt": "ordenarPorSql",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.saltar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "offset",
+      "pt": "saltar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.bloquearParaAlterar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "lockForUpdate",
+      "pt": "bloquearParaAlterar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.bloquearParaLer",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "sharedLock",
+      "pt": "bloquearParaLer",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.semEscopo",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "withoutScope",
+      "pt": "semEscopo",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.ondeGrupo",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "whereNested",
+      "pt": "ondeGrupo",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.ouOndeGrupo",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "orWhereNested",
+      "pt": "ouOndeGrupo",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.existe",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "exists",
+      "pt": "existe",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.somar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "sum",
+      "pt": "somar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.media",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "avg",
+      "pt": "media",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.minimo",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "min",
+      "pt": "minimo",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.maximo",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "max",
+      "pt": "maximo",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.atualizar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "update",
+      "pt": "atualizar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.aumentar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "increment",
+      "pt": "aumentar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.diminuir",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "decrement",
+      "pt": "diminuir",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.inserirOuAtualizar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\QueryBuilder",
+      "en": "upsert",
+      "pt": "inserirOuAtualizar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.quando",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\ModelQuery",
+      "en": "when",
+      "pt": "quando",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.ouOndeTem",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\ModelQuery",
+      "en": "orWhereHas",
+      "pt": "ouOndeTem",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.ondeNaoTem",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\ModelQuery",
+      "en": "whereDoesntHave",
+      "pt": "ondeNaoTem",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.naoTem",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\ModelQuery",
+      "en": "doesntHave",
+      "pt": "naoTem",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.comApagados",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\ModelQuery",
+      "en": "withTrashed",
+      "pt": "comApagados",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.soApagados",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\ModelQuery",
+      "en": "onlyTrashed",
+      "pt": "soApagados",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.encontrar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\ModelQuery",
+      "en": "find",
+      "pt": "encontrar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.encontrarOuFalhar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\ModelQuery",
+      "en": "findOrFail",
+      "pt": "encontrarOuFalhar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.emBlocosPorId",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\ModelQuery",
+      "en": "chunkById",
+      "pt": "emBlocosPorId",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.percorrer",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\ModelQuery",
+      "en": "cursor",
+      "pt": "percorrer",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.apagar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\ModelQuery",
+      "en": "delete",
+      "pt": "apagar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Consulta.apagarDefinitivamente",
+      "kind": "method",
+      "class": "Luany\\Pt\\Consulta",
+      "en_class": "Luany\\Database\\ModelQuery",
+      "en": "forceDelete",
+      "pt": "apagarDefinitivamente",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Modelo.aumentar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Modelo",
+      "en_class": "Luany\\Database\\Model",
+      "en": "increment",
+      "pt": "aumentar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Modelo.diminuir",
+      "kind": "method",
+      "class": "Luany\\Pt\\Modelo",
+      "en_class": "Luany\\Database\\Model",
+      "en": "decrement",
+      "pt": "diminuir",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Modelo.observar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Modelo",
+      "en_class": "Luany\\Database\\Model",
+      "en": "observe",
+      "pt": "observar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Modelo.antesDeCriar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Modelo",
+      "en_class": "Luany\\Database\\Model",
+      "en": "creating",
+      "pt": "antesDeCriar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Modelo.depoisDeCriar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Modelo",
+      "en_class": "Luany\\Database\\Model",
+      "en": "created",
+      "pt": "depoisDeCriar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Modelo.antesDeAtualizar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Modelo",
+      "en_class": "Luany\\Database\\Model",
+      "en": "updating",
+      "pt": "antesDeAtualizar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Modelo.depoisDeAtualizar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Modelo",
+      "en_class": "Luany\\Database\\Model",
+      "en": "updated",
+      "pt": "depoisDeAtualizar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Modelo.antesDeGuardar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Modelo",
+      "en_class": "Luany\\Database\\Model",
+      "en": "saving",
+      "pt": "antesDeGuardar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Modelo.depoisDeGuardar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Modelo",
+      "en_class": "Luany\\Database\\Model",
+      "en": "saved",
+      "pt": "depoisDeGuardar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Modelo.antesDeApagar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Modelo",
+      "en_class": "Luany\\Database\\Model",
+      "en": "deleting",
+      "pt": "antesDeApagar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Modelo.depoisDeApagar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Modelo",
+      "en_class": "Luany\\Database\\Model",
+      "en": "deleted",
+      "pt": "depoisDeApagar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Modelo.antesDeRestaurar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Modelo",
+      "en_class": "Luany\\Database\\Model",
+      "en": "restoring",
+      "pt": "antesDeRestaurar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Modelo.depoisDeRestaurar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Modelo",
+      "en_class": "Luany\\Database\\Model",
+      "en": "restored",
+      "pt": "depoisDeRestaurar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\EliminacaoLogica.restaurar",
+      "kind": "method",
+      "class": "Luany\\Pt\\EliminacaoLogica",
+      "en_class": "Luany\\Database\\Concerns\\SoftDeletes",
+      "en": "restore",
+      "pt": "restaurar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\EliminacaoLogica.apagarDefinitivamente",
+      "kind": "method",
+      "class": "Luany\\Pt\\EliminacaoLogica",
+      "en_class": "Luany\\Database\\Concerns\\SoftDeletes",
+      "en": "forceDelete",
+      "pt": "apagarDefinitivamente",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\EliminacaoLogica.foiApagado",
+      "kind": "method",
+      "class": "Luany\\Pt\\EliminacaoLogica",
+      "en_class": "Luany\\Database\\Concerns\\SoftDeletes",
+      "en": "trashed",
+      "pt": "foiApagado",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Tarefa.esperar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Tarefa",
+      "en_class": "Luany\\Framework\\Queue\\Job",
+      "en": "backoff",
+      "pt": "esperar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Tarefa.falhou",
+      "kind": "method",
+      "class": "Luany\\Pt\\Tarefa",
+      "en_class": "Luany\\Framework\\Queue\\Job",
+      "en": "failed",
+      "pt": "falhou",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Agenda.chamar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Agenda",
+      "en_class": "Luany\\Framework\\Schedule\\Schedule",
+      "en": "call",
+      "pt": "chamar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Agenda.tarefa",
+      "kind": "method",
+      "class": "Luany\\Pt\\Agenda",
+      "en_class": "Luany\\Framework\\Schedule\\Schedule",
+      "en": "job",
+      "pt": "tarefa",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\TarefaAgendada.aCadaMinuto",
+      "kind": "method",
+      "class": "Luany\\Pt\\TarefaAgendada",
+      "en_class": "Luany\\Framework\\Schedule\\Task",
+      "en": "everyMinute",
+      "pt": "aCadaMinuto",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\TarefaAgendada.aCadaMinutos",
+      "kind": "method",
+      "class": "Luany\\Pt\\TarefaAgendada",
+      "en_class": "Luany\\Framework\\Schedule\\Task",
+      "en": "everyMinutes",
+      "pt": "aCadaMinutos",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\TarefaAgendada.aCadaHora",
+      "kind": "method",
+      "class": "Luany\\Pt\\TarefaAgendada",
+      "en_class": "Luany\\Framework\\Schedule\\Task",
+      "en": "hourly",
+      "pt": "aCadaHora",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\TarefaAgendada.diariamente",
+      "kind": "method",
+      "class": "Luany\\Pt\\TarefaAgendada",
+      "en_class": "Luany\\Framework\\Schedule\\Task",
+      "en": "daily",
+      "pt": "diariamente",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\TarefaAgendada.diasUteis",
+      "kind": "method",
+      "class": "Luany\\Pt\\TarefaAgendada",
+      "en_class": "Luany\\Framework\\Schedule\\Task",
+      "en": "weekdays",
+      "pt": "diasUteis",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\TarefaAgendada.semanalmente",
+      "kind": "method",
+      "class": "Luany\\Pt\\TarefaAgendada",
+      "en_class": "Luany\\Framework\\Schedule\\Task",
+      "en": "weekly",
+      "pt": "semanalmente",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\TarefaAgendada.mensalmente",
+      "kind": "method",
+      "class": "Luany\\Pt\\TarefaAgendada",
+      "en_class": "Luany\\Framework\\Schedule\\Task",
+      "en": "monthly",
+      "pt": "mensalmente",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\TarefaAgendada.fusoHorario",
+      "kind": "method",
+      "class": "Luany\\Pt\\TarefaAgendada",
+      "en_class": "Luany\\Framework\\Schedule\\Task",
+      "en": "timezone",
+      "pt": "fusoHorario",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\TarefaAgendada.quando",
+      "kind": "method",
+      "class": "Luany\\Pt\\TarefaAgendada",
+      "en_class": "Luany\\Framework\\Schedule\\Task",
+      "en": "when",
+      "pt": "quando",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\TarefaAgendada.semSobreposicao",
+      "kind": "method",
+      "class": "Luany\\Pt\\TarefaAgendada",
+      "en_class": "Luany\\Framework\\Schedule\\Task",
+      "en": "withoutOverlapping",
+      "pt": "semSobreposicao",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Disco.guardar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Disco",
+      "en_class": "Luany\\Framework\\Storage\\Disk",
+      "en": "put",
+      "pt": "guardar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Disco.guardarEnviado",
+      "kind": "method",
+      "class": "Luany\\Pt\\Disco",
+      "en_class": "Luany\\Framework\\Storage\\Disk",
+      "en": "putUpload",
+      "pt": "guardarEnviado",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Disco.ler",
+      "kind": "method",
+      "class": "Luany\\Pt\\Disco",
+      "en_class": "Luany\\Framework\\Storage\\Disk",
+      "en": "get",
+      "pt": "ler",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Disco.abrir",
+      "kind": "method",
+      "class": "Luany\\Pt\\Disco",
+      "en_class": "Luany\\Framework\\Storage\\Disk",
+      "en": "stream",
+      "pt": "abrir",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Disco.existe",
+      "kind": "method",
+      "class": "Luany\\Pt\\Disco",
+      "en_class": "Luany\\Framework\\Storage\\Disk",
+      "en": "exists",
+      "pt": "existe",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Disco.apagar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Disco",
+      "en_class": "Luany\\Framework\\Storage\\Disk",
+      "en": "delete",
+      "pt": "apagar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Disco.copiar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Disco",
+      "en_class": "Luany\\Framework\\Storage\\Disk",
+      "en": "copy",
+      "pt": "copiar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Disco.mover",
+      "kind": "method",
+      "class": "Luany\\Pt\\Disco",
+      "en_class": "Luany\\Framework\\Storage\\Disk",
+      "en": "move",
+      "pt": "mover",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Disco.tamanho",
+      "kind": "method",
+      "class": "Luany\\Pt\\Disco",
+      "en_class": "Luany\\Framework\\Storage\\Disk",
+      "en": "size",
+      "pt": "tamanho",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Disco.ultimaAlteracao",
+      "kind": "method",
+      "class": "Luany\\Pt\\Disco",
+      "en_class": "Luany\\Framework\\Storage\\Disk",
+      "en": "lastModified",
+      "pt": "ultimaAlteracao",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Disco.ficheiros",
+      "kind": "method",
+      "class": "Luany\\Pt\\Disco",
+      "en_class": "Luany\\Framework\\Storage\\Disk",
+      "en": "files",
+      "pt": "ficheiros",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Disco.urlTemporario",
+      "kind": "method",
+      "class": "Luany\\Pt\\Disco",
+      "en_class": "Luany\\Framework\\Storage\\Disk",
+      "en": "temporaryUrl",
+      "pt": "urlTemporario",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Disco.resposta",
+      "kind": "method",
+      "class": "Luany\\Pt\\Disco",
+      "en_class": "Luany\\Framework\\Storage\\Disk",
+      "en": "response",
+      "pt": "resposta",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Disco.descarregar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Disco",
+      "en_class": "Luany\\Framework\\Storage\\Disk",
+      "en": "download",
+      "pt": "descarregar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Permissoes.definir",
+      "kind": "method",
+      "class": "Luany\\Pt\\Permissoes",
+      "en_class": "Luany\\Framework\\Auth\\Gate",
+      "en": "define",
+      "pt": "definir",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Permissoes.politica",
+      "kind": "method",
+      "class": "Luany\\Pt\\Permissoes",
+      "en_class": "Luany\\Framework\\Auth\\Gate",
+      "en": "policy",
+      "pt": "politica",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Permissoes.antes",
+      "kind": "method",
+      "class": "Luany\\Pt\\Permissoes",
+      "en_class": "Luany\\Framework\\Auth\\Gate",
+      "en": "before",
+      "pt": "antes",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Permissoes.permite",
+      "kind": "method",
+      "class": "Luany\\Pt\\Permissoes",
+      "en_class": "Luany\\Framework\\Auth\\Gate",
+      "en": "allows",
+      "pt": "permite",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Permissoes.recusa",
+      "kind": "method",
+      "class": "Luany\\Pt\\Permissoes",
+      "en_class": "Luany\\Framework\\Auth\\Gate",
+      "en": "denies",
+      "pt": "recusa",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Permissoes.autorizar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Permissoes",
+      "en_class": "Luany\\Framework\\Auth\\Gate",
+      "en": "authorize",
+      "pt": "autorizar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Permissoes.para",
+      "kind": "method",
+      "class": "Luany\\Pt\\Permissoes",
+      "en_class": "Luany\\Framework\\Auth\\Gate",
+      "en": "forUser",
+      "pt": "para",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\ChavesApi.criar",
+      "kind": "method",
+      "class": "Luany\\Pt\\ChavesApi",
+      "en_class": "Luany\\Framework\\Auth\\ApiTokens",
+      "en": "create",
+      "pt": "criar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\ChavesApi.de",
+      "kind": "method",
+      "class": "Luany\\Pt\\ChavesApi",
+      "en_class": "Luany\\Framework\\Auth\\ApiTokens",
+      "en": "of",
+      "pt": "de",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\ChavesApi.revogar",
+      "kind": "method",
+      "class": "Luany\\Pt\\ChavesApi",
+      "en_class": "Luany\\Framework\\Auth\\ApiTokens",
+      "en": "revoke",
+      "pt": "revogar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\ChavesApi.revogarTodas",
+      "kind": "method",
+      "class": "Luany\\Pt\\ChavesApi",
+      "en_class": "Luany\\Framework\\Auth\\ApiTokens",
+      "en": "revokeAll",
+      "pt": "revogarTodas",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\ChavesApi.limpar",
+      "kind": "method",
+      "class": "Luany\\Pt\\ChavesApi",
+      "en_class": "Luany\\Framework\\Auth\\ApiTokens",
+      "en": "prune",
+      "pt": "limpar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Mensagem.para",
+      "kind": "method",
+      "class": "Luany\\Pt\\Mensagem",
+      "en_class": "Luany\\Framework\\Mail\\PendingMail",
+      "en": "to",
+      "pt": "para",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Mensagem.cco",
+      "kind": "method",
+      "class": "Luany\\Pt\\Mensagem",
+      "en_class": "Luany\\Framework\\Mail\\PendingMail",
+      "en": "bcc",
+      "pt": "cco",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Mensagem.responderPara",
+      "kind": "method",
+      "class": "Luany\\Pt\\Mensagem",
+      "en_class": "Luany\\Framework\\Mail\\PendingMail",
+      "en": "replyTo",
+      "pt": "responderPara",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Mensagem.de",
+      "kind": "method",
+      "class": "Luany\\Pt\\Mensagem",
+      "en_class": "Luany\\Framework\\Mail\\PendingMail",
+      "en": "from",
+      "pt": "de",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Mensagem.assunto",
+      "kind": "method",
+      "class": "Luany\\Pt\\Mensagem",
+      "en_class": "Luany\\Framework\\Mail\\PendingMail",
+      "en": "subject",
+      "pt": "assunto",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Mensagem.anexar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Mensagem",
+      "en_class": "Luany\\Framework\\Mail\\PendingMail",
+      "en": "attach",
+      "pt": "anexar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Mensagem.enviar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Mensagem",
+      "en_class": "Luany\\Framework\\Mail\\PendingMail",
+      "en": "send",
+      "pt": "enviar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Mensagem.porNaFila",
+      "kind": "method",
+      "class": "Luany\\Pt\\Mensagem",
+      "en_class": "Luany\\Framework\\Mail\\PendingMail",
+      "en": "queue",
+      "pt": "porNaFila",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Mensagem.enviarTexto",
+      "kind": "method",
+      "class": "Luany\\Pt\\Mensagem",
+      "en_class": "Luany\\Framework\\Mail\\PendingMail",
+      "en": "sendText",
+      "pt": "enviarTexto",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Autenticacao.tentar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Autenticacao",
+      "en_class": "Luany\\Framework\\Auth\\AuthManager",
+      "en": "attempt",
+      "pt": "tentar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Autenticacao.entrar",
+      "kind": "method",
+      "class": "Luany\\Pt\\Autenticacao",
+      "en_class": "Luany\\Framework\\Auth\\AuthManager",
+      "en": "login",
+      "pt": "entrar",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Autenticacao.sair",
+      "kind": "method",
+      "class": "Luany\\Pt\\Autenticacao",
+      "en_class": "Luany\\Framework\\Auth\\AuthManager",
+      "en": "logout",
+      "pt": "sair",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Autenticacao.utilizador",
+      "kind": "method",
+      "class": "Luany\\Pt\\Autenticacao",
+      "en_class": "Luany\\Framework\\Auth\\AuthManager",
+      "en": "user",
+      "pt": "utilizador",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Autenticacao.iniciada",
+      "kind": "method",
+      "class": "Luany\\Pt\\Autenticacao",
+      "en_class": "Luany\\Framework\\Auth\\AuthManager",
+      "en": "check",
+      "pt": "iniciada",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Autenticacao.visitante",
+      "kind": "method",
+      "class": "Luany\\Pt\\Autenticacao",
+      "en_class": "Luany\\Framework\\Auth\\AuthManager",
+      "en": "guest",
+      "pt": "visitante",
+      "variants": []
+    },
+    {
+      "id": "Luany\\Pt\\Autenticacao.destino",
+      "kind": "method",
+      "class": "Luany\\Pt\\Autenticacao",
+      "en_class": "Luany\\Framework\\Auth\\AuthManager",
+      "en": "intended",
+      "pt": "destino",
+      "variants": []
+    },
+    {
+      "id": "fn.despachar",
+      "kind": "function",
+      "en": "dispatch",
+      "pt": "despachar",
+      "variants": []
+    },
+    {
+      "id": "fn.agenda",
+      "kind": "function",
+      "en": "schedule",
+      "pt": "agenda",
+      "variants": []
+    },
+    {
+      "id": "fn.armazenamento",
+      "kind": "function",
+      "en": "storage",
+      "pt": "armazenamento",
+      "variants": []
+    },
+    {
+      "id": "fn.correio",
+      "kind": "function",
+      "en": "mailer",
+      "pt": "correio",
+      "variants": []
+    },
+    {
+      "id": "fn.autenticacao",
+      "kind": "function",
+      "en": "auth",
+      "pt": "autenticacao",
+      "variants": []
+    },
+    {
+      "id": "fn.permissoes",
+      "kind": "function",
+      "en": "gate",
+      "pt": "permissoes",
+      "variants": []
+    },
+    {
+      "id": "fn.pode",
+      "kind": "function",
+      "en": "can",
+      "pt": "pode",
+      "variants": []
+    },
+    {
+      "id": "fn.autorizar",
+      "kind": "function",
+      "en": "authorize",
+      "pt": "autorizar",
+      "variants": []
+    },
+    {
+      "id": "fn.chavesApi",
+      "kind": "function",
+      "en": "apiTokens",
+      "pt": "chavesApi",
+      "variants": []
+    },
+    {
+      "id": "fn.aviso",
+      "kind": "function",
+      "en": "flash",
+      "pt": "aviso",
+      "variants": []
+    },
+    {
+      "id": "fn.obterAviso",
+      "kind": "function",
+      "en": "get_flash",
+      "pt": "obterAviso",
+      "variants": []
+    },
+    {
+      "id": "fn.idioma",
+      "kind": "function",
+      "en": "locale",
+      "pt": "idioma",
+      "variants": []
     }
   ]
 }

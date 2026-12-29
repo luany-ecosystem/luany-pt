@@ -3,3 +3,8 @@ parameters:
     paths:
         - src
     treatPhpDocTypesAsCertain: false
+    ignoreErrors:
+        # A trait for the models of the applications: nothing in src/ uses it.
+        -
+            identifier: trait.unused
+            path: src/EliminacaoLogica.php

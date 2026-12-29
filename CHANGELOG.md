@@ -6,6 +6,23 @@ Versioning follows [Semantic Versioning](https://semver.org/).
 
 ---
 
+## [Unreleased]
+
+### Added
+- **Queries:** `ondeEm`, `ondeNaoEm`, `ondeEntre`, `ondeNulo`, `ondeNaoNulo`, `ondeColuna`, `ondeSql`, `ondeGrupo`, `ondeNaoTem`, `naoTem`, `quando`, `juntar`, `juntarEsquerda`, `agruparPor`, `tendo`, `selecionar`, `distintos`, `ordenarPorDesc`, `saltar`, `somar`, `media`, `minimo`, `maximo`, `existe`, `emBlocosPorId`, `percorrer`, `bloquearParaAlterar`, `bloquearParaLer`, `atualizar`, `apagar`, `aumentar`, `diminuir`, `inserirOuAtualizar`, `comApagados`, `soApagados` and their variants. The full list is in `resources/aliases.pt.json`.
+- `onde('id', 5)` and `ouOnde('id', 5)`: two arguments mean `=`.
+- **Models:** `aumentar`, `diminuir`, `observar` and the events (`antesDeCriar`, `depoisDeCriar`…). `EliminacaoLogica` is the SoftDeletes trait with `restaurar`, `apagarDefinitivamente` and `foiApagado`.
+- **Queue:** `Tarefa` (Job) with `executar`, `esperar` and `falhou`; `despachar()`.
+- **Schedule:** `agenda()->chamar(...)->diariamente('03:00')`.
+- **Files:** `armazenamento()->guardar(...)`.
+- **Authorization:** `pode()`, `autorizar()`, `permissoes()`, `chavesApi()`; `autenticacao()`.
+- **Mail:** `correio($email)->assunto(...)->enviar(...)`.
+- Helpers `lembrar()`, `esquecer()`, `aviso()`, `obterAviso()` and `idioma()`.
+
+### Changed
+- The helpers above are new global functions. If your project has a function of its own with one of these names, declared without `function_exists()`, rename it before updating. The same goes for model methods with the names above and other parameters. A scope with the name of a new query method (`escopoSomar`, `escopoExiste`…) is no longer called: the new method runs instead, sometimes without an error, so rename those scopes too.
+- Requires luany/core 1.7, luany/database 1.16 and luany/framework 1.22.
+
 ## [1.2.0] — 2026-12-28
 
 ### Added
