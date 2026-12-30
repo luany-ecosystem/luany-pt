@@ -1,5 +1,7 @@
 # luany/pt — Luany em Português
 
+> **Só para o Luany 1.x.** Este pacote funciona com o Luany 1.x e está completo: recebe correções, mas não novas funcionalidades. O Luany 2.0 tem a API só em inglês. Um projeto que usa `luany/pt` fica na 1.x.
+
 A API do framework [Luany](https://docs.luany.dev) em português: modelos, consultas, migrations, rotas e helpers.
 
 ```bash
